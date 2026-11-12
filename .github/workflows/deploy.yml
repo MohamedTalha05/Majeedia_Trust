@@ -27,7 +27,7 @@ jobs:
       # Builds the static site: every page is pre-rendered to HTML, plus 404.html, sitemap.xml and robots.txt.
       - run: npm run build
         env:
-          SITE_URL: https://web.majeedia.org
+          SITE_URL: https://majeedia.org
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist

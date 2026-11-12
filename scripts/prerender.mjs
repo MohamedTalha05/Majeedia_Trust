@@ -6,7 +6,7 @@ import { pathToFileURL } from 'node:url';
 
 const OUT = path.resolve('dist');
 const SSR = path.resolve('dist-ssr');
-const siteUrl = (process.env.SITE_URL ?? 'https://web.majeedia.org').replace(/\/+$/, '');
+const siteUrl = (process.env.SITE_URL ?? 'https://majeedia.org').replace(/\/+$/, '');
 const config = { siteUrl };
 
 const { render, STATIC_CONTENT: content, sitemapPaths } = await import(pathToFileURL(path.join(SSR, 'entry-server.js')).href);
