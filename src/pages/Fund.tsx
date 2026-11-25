@@ -65,7 +65,6 @@ export function Fund() {
               {f.circleTitle}
             </h2>
             <p className="mt-5 text-lg">{f.circleText}</p>
-            <p className="mt-5 text-sm text-muted">{f.circleNote}</p>
             {s.supportButtonEnabled && s.supportButtonUrl && (
               <a
                 href={s.supportButtonUrl}

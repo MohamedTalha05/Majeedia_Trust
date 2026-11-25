@@ -80,7 +80,7 @@ export const en = {
         'How Majeedia Trust records, reviews and reports its family-funded charitable activity: verified impact figures, fund overview and reports.',
     },
     fund: {
-      title: 'How the Family Fund Works | Majeedia Trust',
+      title: 'How the Funds Works | Majeedia Trust',
       description:
         'The operating model of the Majeedia Trust family fund: family resources, charitable giving including Zakat where applicable, assessment, allocation, documentation and review.',
     },
@@ -126,29 +126,29 @@ export const en = {
 
   home: {
     eyebrow: 'A family-led charitable initiative',
-    title: 'A Family Legacy. A Lasting Impact.',
+    title: 'The Trust Legacy. A Lasting Impact.',
     subtitle:
-      'Majeedia Trust carries forward a family’s commitment to responsible giving through a structured, transparent and sustainable family-led charitable initiative.',
+      'Majeedia Trust carries forward a trustee’s commitment to responsible giving through a structured, transparent and sustainable trustee-led charitable initiative.',
     ctaStory: 'Our Story',
     ctaImpact: 'Explore Our Impact',
     heroImageAlt: 'Children sitting on the carpet of a mosque as a teacher writes on the blackboard, the girls in headscarves',
-    motto: ['A family legacy.', 'A structured fund.', 'A lasting impact.'],
+    motto: ['Trustees’ legacy.', 'A structured fund.', 'A lasting impact.'],
 
     legacyEyebrow: 'Our legacy',
     legacyTitle: 'From Family Land to a Legacy of Giving',
     legacyText: [
       'Majeedia Trust began with a family decision. A parent chose to sell family-owned land and use the proceeds to establish the foundation of the family’s charitable fund.',
-      'What started as a single act of generosity has become a lasting commitment: the family continues to support charitable work through its own resources and contributions, including Zakat where applicable.',
+      'What started as a single act of generosity has become a lasting commitment: the family continues to support charitable work through its own resources and contributions, including Zakat, sadqath, and gifts where applicable.',
     ],
-    fundLabel: 'Initial family fund',
+    fundLabel: 'Initial contributed fund by Trustees',
     fundValue: 'Approximately ₹65 lakh',
     journey: ['Family Land', 'Initial Family Fund', 'Structured Giving', 'Community Support', 'Long-Term Sustainability'],
     ctaReadStory: 'Read Our Story',
 
     purposeEyebrow: 'Our purpose',
-    purposeTitle: 'Turning Family Resources into Lasting Impact',
+    purposeTitle: 'Turning Family Resources, Zakath, Sadqa, and gifts into Lasting Impact',
     purposeText:
-      'We aim to use family resources responsibly: to support people facing genuine needs and to contribute to meaningful community initiatives, with the same care a family gives to its own.',
+      'We aim to use trustees’ and donors’ resources responsibly: to support people facing genuine needs and to contribute to meaningful community initiatives, with the same care a family gives to its own.',
 
     supportEyebrow: 'What we support',
     supportTitle: 'Carefully chosen areas of support',
@@ -157,21 +157,21 @@ export const en = {
     ctaDiscover: 'Discover Our Work',
 
     fundEyebrow: 'The family fund',
-    fundTitle: 'How the Family Fund Works',
+    fundTitle: 'How the Funds Works',
     fundText:
-      'The goal is a structured process in which charitable support can continue reliably, without depending excessively on any one person’s involvement.',
-    ctaFund: 'How the Family Fund Works',
+      'The goal is a structured process in which charitable support continues reliably on generous donations, sadqa, gifts, and Zakath.',
+    ctaFund: 'How the Funds Works',
 
     transparencyEyebrow: 'Transparency',
     transparencyTitle: 'Giving with Responsibility. Managing with Transparency.',
     transparencyText:
-      'We want to give a clear view of how family-supported resources are used. Contributions and allocations are recorded, and only verified figures are published.',
+      'We want to give a clear view of how people’s support and our resources are used. Contributions and allocations are recorded, and only verified figures are published.',
     ctaTransparency: 'View Our Transparency',
 
     visionEyebrow: 'Looking ahead',
     visionTitle: 'Built for the next 20–30 years, and beyond',
     visionText:
-      'The objective is not only to help today, but to build a sustainable system of giving that future generations of the family can continue.',
+      'The objective is not only to help today, but to build a sustainable system of giving that future generations of the donors and trustees fund can continue.',
     ctaVision: 'Our Long-Term Vision',
     visionImageAlt: 'Families walking towards a brick mosque with a minaret and a softly lit entrance at sunset',
 
@@ -197,8 +197,8 @@ export const en = {
   ],
 
   fundFlow: [
-    { title: 'Family Contributions & Charitable Giving', text: 'Family resources and contributions, including Zakat where applicable.' },
-    { title: 'Majeedia Trust Family Fund', text: 'Resources are held and managed together as one fund.' },
+    { title: 'The Trustees Family Contributions & Charitable Giving', text: 'Family resources and contributions, including Zakat where applicable.' },
+    { title: 'Majeedia Trust Funds', text: 'Resources are held and managed together as one fund.' },
     { title: 'Assessment & Responsible Allocation', text: 'Needs and projects are assessed before support is given.' },
     { title: 'Individuals, Families & Projects', text: 'Support reaches people and initiatives with genuine needs.' },
     { title: 'Documented Impact', text: 'Allocations and outcomes are recorded.' },
@@ -433,7 +433,7 @@ export const en = {
 
   fund: {
     eyebrow: 'Family fund',
-    title: 'How the Family Fund Works',
+    title: 'How the Funds Works',
     lead: 'Family-led today, with the potential to grow responsibly tomorrow.',
     flowTitle: 'From family contribution to lasting impact',
     flowText:
@@ -459,11 +459,7 @@ export const en = {
       'Questions of Zakat eligibility are matters of religious guidance. Details of how Zakat is governed will be published once confirmed.',
     circleTitle: 'Growing the Circle of Giving',
     circleText:
-      'We Majeedia Trust requests the donors to contribute to any one or to all the projects, such as widow pension, Religious education, madrasa education, to read Quranic and Hifz-Quran by girls, medical support for poor patients, disability support, pension to destitute — besides maintaining school buildings structures, electricity and water-pumping charges to overhead tanks for cleanliness and the health of the students.',
-    circleText2:
-      'At present, about 50 children get Quranic education, and elderly women learn recital of the Quran, and other Matured Girls do Hifz (memorise) the whole Quran, from morning at 9 AM to 3 PM.',
-    circleText3:
-      'We request you to donate your Sadaqah, Zakat and other gifts for the sustainability of the above projects every month in denominations of ₹200 and multiples such as ₹200, ₹400, ₹600, etc., every month.',
+      'Majeedia Trust is currently supported primarily through its close donors and trustee network. As the Trust develops, it may explore opportunities to receive support from trusted friends, well-wishers and other supporters, where it is appropriate and legally permitted.',
     circleChannelsTitle: 'Possible future support channels',
     circleChannels: [
       'Trusted personal networks',

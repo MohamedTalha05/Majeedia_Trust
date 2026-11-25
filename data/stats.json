@@ -2,7 +2,7 @@
   {
     "id": "initial-fund",
     "label": {
-      "en": "Initial family fund"
+      "en": "Initial contributed fund by Trustees"
     },
     "value": "≈ ₹65 lakh",
     "note": {
@@ -16,9 +16,9 @@
     "label": {
       "en": "Maintenance fund"
     },
-    "value": "₹50,000",
+    "value": "₹60,000",
     "note": {
-      "en": "Collected from close family to run the Trust"
+      "en": "Collected from donors and trustees to Rs 6000 per month"
     },
     "verified": true,
     "order": 2
@@ -26,9 +26,9 @@
   {
     "id": "live-projects",
     "label": {
-      "en": "Live sponsorship programmes"
+      "en": "Live sponsorship and Charity programmes"
     },
-    "value": "5",
+    "value": "₹5 lakhs",
     "note": {
       "en": "Widows & destitute, medical support, girls’ Hifz, education and madrasa maintenance"
     },
