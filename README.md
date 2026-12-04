@@ -101,7 +101,7 @@ Use **Download backup** in the admin panel regularly, and back up the `data/` an
 
 - Every page is server-rendered with a unique `<title>`, meta description, canonical URL, Open Graph tags and JSON-LD (`Organization`, `WebPage`/`AboutPage`/`ContactPage`/`FAQPage`, `BreadcrumbList`, `Article`).
 - `/sitemap.xml` is generated from the live content; `/robots.txt` excludes `/admin` and `/api`.
-- Content-wise, the FAQ explicitly answers what the Trust is, how it was established, how the fund works, how it is funded and whether it accepts donations.
+- Content-wise, the FAQ explicitly answers what the Trust is, how it was established, how the funds works, how it is funded and whether it accepts donations.
 
 ## Security & privacy
 

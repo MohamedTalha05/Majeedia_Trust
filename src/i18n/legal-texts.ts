@@ -91,7 +91,8 @@ export const IMPRINT: Record<Lang, LegalText> = {
       {
         title: 'Registration Details',
         paragraphs: [
-          'Registration Number: 4/80/2019',
+          'Registration Number: T.Nagar - 4/80/2019',
+          'Registration Date: 03/07/2019',
         ],
       },
       {
@@ -148,9 +149,9 @@ export const TERMS: Record<Lang, LegalText> = {
       {
         title: '2. About Majeedia Trust and This Website',
         paragraphs: [
-          'Majeedia Trust is a family-led charitable initiative committed to responsible, transparent and sustainable giving. The Trust supports individuals, families and community projects across areas including education, widow support, girls\u2019 education, disability support, welfare and masjid projects.',
+          'Majeedia Trust is a charitable initiative committed to responsible, transparent and sustainable giving. The Trust supports individuals, families and community projects across areas including education, widow support, girls\u2019 education, disability support, welfare and masjid projects.',
           'This website provides information about Majeedia Trust, its charitable activities, its family fund, and ways to support the Trust\u2019s work. It also facilitates online donations for live charitable programmes.',
-          'Majeedia Trust operates as a family-led charitable initiative. [To be confirmed: details of formal registration, legal structure and jurisdiction will be published once officially verified.]',
+          'Majeedia Trust operates as a charitable initiative. [To be confirmed: details of formal registration, legal structure and jurisdiction will be published once officially verified.]',
         ],
       },
       {
