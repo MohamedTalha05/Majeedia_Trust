@@ -460,6 +460,11 @@ export const en = {
     circleTitle: 'Growing the Circle of Giving',
     circleText:
       'Majeedia Trust is currently supported primarily through its close donors and trustee network. As the Trust develops, it may explore opportunities to receive support from trusted friends, well-wishers and other supporters, where it is appropriate and legally permitted.',
+    circleAppeal: [
+      'Majeedia Trust requests donors to contribute to any one, or all, of its projects: widow pension, religious education, madrasa education, Quranic reading and Hifz-ul-Quran for girls, medical support for poor patients, disability support and pension for the destitute — besides maintaining the school buildings and meeting electricity and water-pumping charges for the overhead tanks, for the cleanliness and health of the students.',
+      'At present, about 50 children receive Quranic education, elderly women learn the recitation of the Quran, and older girls memorise the whole Quran (Hifz), from 9 AM to 3 PM.',
+      'We request you to donate your Sadaqah, Zakat and other gifts every month for the sustainability of these projects, in denominations of ₹200 and its multiples — such as ₹200, ₹400, ₹600 and so on.',
+    ],
     circleChannelsTitle: 'Possible future support channels',
     circleChannels: [
       'Trusted personal networks',

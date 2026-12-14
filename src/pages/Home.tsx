@@ -201,7 +201,11 @@ export function Home() {
             <h2 id="circle" className="mt-6 text-2xl font-medium sm:text-3xl">
               {t.fund.circleTitle}
             </h2>
-            <p className="mt-4 text-lg">{t.fund.circleText}</p>
+            {t.fund.circleAppeal.map((para) => (
+              <p key={para} className="mt-4 text-lg">
+                {para}
+              </p>
+            ))}
             <p className="mt-4 text-sm text-muted">{t.fund.circleNote}</p>
           </div>
         </div>
