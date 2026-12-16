@@ -9,7 +9,7 @@ export function Footer() {
   const { lang, t } = useApp();
 
   const groups: { title: string; items: NavKey[] }[] = [
-    { title: t.common.footerExplore, items: ['support', 'projects', 'impact', 'fund', 'updates'] },
+    { title: t.common.footerExplore, items: ['support', 'projects', 'impact', 'fund'] },
     { title: t.common.footerTrust, items: ['about', 'story', 'vision', 'faq', 'contact'] },
   ];
   const legal = [

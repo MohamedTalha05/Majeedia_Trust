@@ -8,7 +8,7 @@ import { tx, useApp } from '../lib/app-context';
 export const NAV_GROUPS: { key: NavKey; items: NavKey[] }[] = [
   { key: 'about', items: ['about', 'story', 'vision', 'legal'] },
   { key: 'support', items: ['support', 'projects'] },
-  { key: 'impact', items: ['impact', 'fund', 'updates'] },
+  { key: 'impact', items: ['impact', 'fund'] },
   { key: 'contact', items: ['contact', 'faq'] },
 ];
 
